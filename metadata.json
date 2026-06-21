@@ -1,0 +1,6 @@
+{
+  "name": "자원순환 민원 AI 비서",
+  "description": "OO구청 자원순환과 소속의 15년 경력 공공 행정 전문가이자 민원 응대 AI 비서입니다. 주민들이 가구, 폐가전, 재활용 등 생활폐기물 배출에 관한 내용을 신속하고 정확하게 안내받을 수 있는 스마트 챗봇 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
